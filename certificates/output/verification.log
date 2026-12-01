@@ -1,0 +1,4 @@
+512 exhaustive fixed graphs passed
+144 rational-grid edge-role and 432 group-extrema cases passed
+All directly queried role counts: {'required': 14, 'optional': 319, 'never_optimal': 3} SMT queries: 1472
+100 four-by-four exhaustive oracle cases passed

@@ -1,0 +1,5 @@
+method,decided,abstained,vs_text_n,vs_text_agree,vs_text_valid,vs_doc_n,vs_doc_agree,vs_doc_valid
+temporal_point,14,10,14,14,True,14,14,False
+temporal_certified,5,19,5,5,True,5,5,False
+text,16,8,16,16,False,14,14,True
+combined,14,10,14,14,False,14,14,False

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+archive/
+replay_work/
+external_work/
+local_replay/
+/detector/work/
+*.pkl

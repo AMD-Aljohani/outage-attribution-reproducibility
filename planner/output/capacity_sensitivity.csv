@@ -1,0 +1,5 @@
+archive,model,group_min,group_max
+original,episode_capacity_2,1,2
+original,upstream_capacity_2,1,1
+later,episode_capacity_2,1,2
+later,upstream_capacity_2,1,1

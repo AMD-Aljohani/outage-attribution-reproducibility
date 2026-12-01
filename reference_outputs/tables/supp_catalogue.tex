@@ -1,0 +1,26 @@
+\begin{table}[htbp]\centering\scriptsize\setlength{\tabcolsep}{2pt}
+\caption{Upstream catalogue. Onsets in UTC; spread = difference between onsets stated by different sources. Channel: index = provider post-mortem or incident index; legacy = retrospective search partly started from detected episodes.}\label{tab:catalogue}
+\begin{tabular}{p{0.6cm}p{1.5cm}p{1.6cm}rp{2.5cm}p{2.3cm}p{0.9cm}p{4.0cm}}\toprule
+ID & Provider & Onset (low) & Spread & Mechanism & Documentation & Channel & Source\\\midrule
+C00 & Cloudflare/AWS & 2025-08-21 16:27 & 0 & interconnect congestion & provider report & index & \url{https://blog.cloudflare.com/cloudflare-incident-on-august-21-2025/}\\
+C01 & Cloudflare & 2025-09-12 17:57 & 0 & dashboard/API overload & provider report & index & \url{https://blog.cloudflare.com/deep-dive-into-cloudflares-sept-12-dashboard-and-api-outage/}\\
+C02 & AWS & 2025-10-20 06:48 & 0 & DynamoDB DNS race & provider report & index & \url{https://aws.amazon.com/message/101925/}\\
+C03 & Microsoft & 2025-10-29 15:41 & 4 & Front Door configuration & provider report (Azure PIR YKYN-BWZ) & legacy & \url{https://azure.status.microsoft/en-us/status/history/}\\
+C04 & Cloudflare & 2025-11-18 11:20 & 0 & Bot Management feature file & provider report & index & \url{https://blog.cloudflare.com/18-november-2025-outage/}\\
+C05 & Cloudflare & 2025-12-05 08:47 & 0 & configuration change & provider report & index & \url{https://blog.cloudflare.com/5-december-2025-outage/}\\
+C06 & Microsoft & 2026-01-22 18:55 & 0 & M365 North America capacity & provider notice MO1221364, public relay & legacy & \url{https://groups.google.com/g/a-pl/c/53n5wfcRuhQ}\\
+C07 & Cloudflare & 2026-02-20 17:48 & 8 & BYOIP prefix withdrawal (BGP) & provider report & index & \url{https://blog.cloudflare.com/cloudflare-outage-february-20-2026/}\\
+C08 & AWS & 2026-03-01 12:30 & 0 & physical damage mec1-az2 & provider status via press & legacy & \url{https://www.meed.com/amazon-data-centre-hit-highlights-sector-vulnerabilities}\\
+C09 & AWS & 2026-05-07 23:20 & 0 & thermal event use1-az4 & provider status via press & legacy & \url{https://www.theregister.com/off-prem/2026/05/08/aws-warns-of-ec2-impairment-as-power-loss-hits-notorious-us-east-1-region/5235509}\\
+C10 & Cloudflare & 2026-06-22 13:35 & 0 & third-party fibre cut & provider status & legacy & \url{https://www.cloudflarestatus.com/incidents/v3yl7jqmqj51}\\
+C11 & AWS & 2026-07-16 07:45 & 0 & CloudFront VPC Origins config & provider status via press & legacy & \url{https://blog.incidenthub.cloud/aws-cloudfront-outage-jul-16-2026}\\
+C12 & Microsoft & 2026-07-23 14:44 & 0 & WAN route removal & provider report (Azure PIR ZJV6-SGG) via press & legacy & \url{https://www.networkworld.com/article/4201168/microsoft-explains-why-its-west-us-azure-and-cloud-services-failed.html}\\
+C13 & AWS & 2026-07-24 10:55 & 0 & border routing & provider status via press & legacy & \url{https://blog.incidenthub.cloud/aws-us-west-2-outage-jul-24-2026}\\
+C14 & Google & 2026-08-20 15:00 & 40 & network congestion us-west1 & provider report & index & \url{https://status.cloud.google.com/incidents/utF3FMFdQfwBzJcGG6vf}\\
+C15 & Google & 2026-09-01 14:41 & 1 & fabric isolation us-central1-b & provider report & index & \url{https://status.cloud.google.com/incidents/J5ia5t9p3g9Q5Wi7r8Ev}\\
+C16 & Salesforce & 2026-09-16 07:50 & 0 & login service exhaustion & provider status via press & legacy & \url{https://cxtoday.com/salesforce-outage-chaos-the-week-uptime-lost-its-impact}\\
+C17 & Cloudflare & 2026-01-07 23:48 & 1111 & DNS record ordering (rollout to declaration) & provider report & index & \url{https://blog.cloudflare.com/cname-a-record-order-dns-standards/}\\
+C18 & Cloudflare & 2026-01-22 20:25 & 0 & Miami route leak (BGP) & provider report & index & \url{https://blog.cloudflare.com/route-leak-incident-january-22-2026/}\\
+C19 & Google & 2026-06-05 07:00 & 0 & connectivity incident & provider history & index & \url{https://status.cloud.google.com/incidents/5fGQt4VbkDnr3Yp8PXPr}\\
+\bottomrule\end{tabular}
+\end{table}

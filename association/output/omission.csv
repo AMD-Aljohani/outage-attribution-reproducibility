@@ -1,0 +1,15 @@
+cluster,removed,temporal_point_after,temporal_certified_after,combined_after
+E00,C00,none,abstain,abstain
+E01,C02,none,abstain,abstain
+E02,C03,none,abstain,abstain
+E03,C04,none,abstain,abstain
+E04,C05,none,abstain,abstain
+E06,C06,C18,abstain,abstain
+E07,C08,none,abstain,abstain
+E08,C09,none,abstain,abstain
+T0622,C10,none,abstain,abstain
+E09,C11,none,abstain,abstain
+T0723,C12,none,abstain,abstain
+E10,C13,none,abstain,abstain
+T0901,C15,none,abstain,abstain
+T0916,C16,none,abstain,abstain

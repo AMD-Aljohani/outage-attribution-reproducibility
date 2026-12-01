@@ -1,0 +1,21 @@
+id,providers,onset_low,onset_high,mechanism,scope,documentation,channel,source,semantics_spread_min
+C00,Cloudflare|AWS,2025-08-21 16:27:00+00:00,2025-08-21 16:27:00+00:00,interconnect congestion,interconnect,provider report,index,https://blog.cloudflare.com/cloudflare-incident-on-august-21-2025/,0.0
+C01,Cloudflare,2025-09-12 17:57:00+00:00,2025-09-12 17:57:00+00:00,dashboard/API overload,control plane,provider report,index,https://blog.cloudflare.com/deep-dive-into-cloudflares-sept-12-dashboard-and-api-outage/,0.0
+C02,AWS,2025-10-20 06:48:00+00:00,2025-10-20 06:48:00+00:00,DynamoDB DNS race,region us-east-1,provider report,index,https://aws.amazon.com/message/101925/,0.0
+C03,Microsoft,2025-10-29 15:41:00+00:00,2025-10-29 15:45:00+00:00,Front Door configuration,global edge,provider report (Azure PIR YKYN-BWZ),legacy,https://azure.status.microsoft/en-us/status/history/,4.0
+C04,Cloudflare,2025-11-18 11:20:00+00:00,2025-11-18 11:20:00+00:00,Bot Management feature file,global edge,provider report,index,https://blog.cloudflare.com/18-november-2025-outage/,0.0
+C05,Cloudflare,2025-12-05 08:47:00+00:00,2025-12-05 08:47:00+00:00,configuration change,global edge,provider report,index,https://blog.cloudflare.com/5-december-2025-outage/,0.0
+C06,Microsoft,2026-01-22 18:55:00+00:00,2026-01-22 18:55:00+00:00,M365 North America capacity,regional service,"provider notice MO1221364, public relay",legacy,https://groups.google.com/g/a-pl/c/53n5wfcRuhQ,0.0
+C07,Cloudflare,2026-02-20 17:48:00+00:00,2026-02-20 17:56:00+00:00,BYOIP prefix withdrawal (BGP),customer prefixes,provider report,index,https://blog.cloudflare.com/cloudflare-outage-february-20-2026/,8.0
+C08,AWS,2026-03-01 12:30:00+00:00,2026-03-01 12:30:00+00:00,physical damage mec1-az2,availability zone,provider status via press,legacy,https://www.meed.com/amazon-data-centre-hit-highlights-sector-vulnerabilities,0.0
+C09,AWS,2026-05-07 23:20:00+00:00,2026-05-07 23:20:00+00:00,thermal event use1-az4,availability zone,provider status via press,legacy,https://www.theregister.com/off-prem/2026/05/08/aws-warns-of-ec2-impairment-as-power-loss-hits-notorious-us-east-1-region/5235509,0.0
+C10,Cloudflare,2026-06-22 13:35:00+00:00,2026-06-22 13:35:00+00:00,third-party fibre cut,regional network,provider status,legacy,https://www.cloudflarestatus.com/incidents/v3yl7jqmqj51,0.0
+C11,AWS,2026-07-16 07:45:00+00:00,2026-07-16 07:45:00+00:00,CloudFront VPC Origins config,global edge feature,provider status via press,legacy,https://blog.incidenthub.cloud/aws-cloudfront-outage-jul-16-2026,0.0
+C12,Microsoft,2026-07-23 14:44:00+00:00,2026-07-23 14:44:00+00:00,WAN route removal,region,provider report (Azure PIR ZJV6-SGG) via press,legacy,https://www.networkworld.com/article/4201168/microsoft-explains-why-its-west-us-azure-and-cloud-services-failed.html,0.0
+C13,AWS,2026-07-24 10:55:00+00:00,2026-07-24 10:55:00+00:00,border routing,region us-west-2,provider status via press,legacy,https://blog.incidenthub.cloud/aws-us-west-2-outage-jul-24-2026,0.0
+C14,Google,2026-08-20 15:00:00+00:00,2026-08-20 15:40:00+00:00,network congestion us-west1,region,provider report,index,https://status.cloud.google.com/incidents/utF3FMFdQfwBzJcGG6vf,40.0
+C15,Google,2026-09-01 14:41:00+00:00,2026-09-01 14:42:00+00:00,fabric isolation us-central1-b,zone,provider report,index,https://status.cloud.google.com/incidents/J5ia5t9p3g9Q5Wi7r8Ev,1.0
+C16,Salesforce,2026-09-16 07:50:00+00:00,2026-09-16 07:50:00+00:00,login service exhaustion,global,provider status via press,legacy,https://cxtoday.com/salesforce-outage-chaos-the-week-uptime-lost-its-impact,0.0
+C17,Cloudflare,2026-01-07 23:48:00+00:00,2026-01-08 18:19:00+00:00,DNS record ordering (rollout to declaration),resolver,provider report,index,https://blog.cloudflare.com/cname-a-record-order-dns-standards/,1111.0
+C18,Cloudflare,2026-01-22 20:25:00+00:00,2026-01-22 20:25:00+00:00,Miami route leak (BGP),regional routing,provider report,index,https://blog.cloudflare.com/route-leak-incident-january-22-2026/,0.0
+C19,Google,2026-06-05 07:00:00+00:00,2026-06-05 07:00:00+00:00,connectivity incident,product,provider history,index,https://status.cloud.google.com/incidents/5fGQt4VbkDnr3Yp8PXPr,0.0

@@ -1,0 +1,13 @@
+ep,start,span_h,families,observed,share,smax,text_label,mentions,doc_provider,doc_scope,text_agrees,also_D2,also_D3,also_D4,also_D5,also_D6
+0,2025-08-21 16:40,3.3,30,459,0.065,11.6,AWS,3,Cloudflare/AWS,CF-AWS use1 interconnect,True,True,False,True,True,True
+1,2025-10-20 06:10,14.5,201,489,0.411,74.8,AWS,92,AWS,us-east-1 region,True,True,True,True,True,True
+2,2025-10-29 15:10,3.0,43,499,0.086,21.3,Microsoft,13,Microsoft,Front Door edge,True,True,True,True,True,True
+3,2025-11-18 10:50,4.8,128,504,0.254,62.2,Cloudflare,59,Cloudflare,global edge config,True,True,True,True,True,True
+4,2025-12-05 08:00,2.5,57,511,0.112,54.6,Cloudflare,22,Cloudflare,global edge config,True,True,True,True,True,True
+5,2026-01-05 13:20,1.8,11,518,0.021,5.9,unattributed,0,undocumented,,,False,False,False,False,False
+6,2026-01-22 20:10,2.3,24,520,0.046,6.7,Microsoft,14,Microsoft,Microsoft 365,True,True,False,True,True,True
+7,2026-03-01 12:20,2.8,17,539,0.032,11.6,AWS,9,AWS,me-central-1,True,True,False,True,False,True
+8,2026-05-07 23:40,3.8,45,563,0.08,17.9,AWS,12,AWS,us-east-1 region,True,True,True,True,True,True
+9,2026-07-16 07:40,2.0,22,587,0.037,5.6,AWS,4,AWS,CloudFront edge,True,True,False,True,False,True
+10,2026-07-24 10:30,2.2,31,593,0.052,10.1,AWS,4,AWS,us-west-2 region,True,True,True,True,True,True
+11,2026-09-03 21:10,2.2,28,598,0.047,8.1,AWS,4,AWS,us-west-2 region (unconfirmed),True,True,True,True,False,True

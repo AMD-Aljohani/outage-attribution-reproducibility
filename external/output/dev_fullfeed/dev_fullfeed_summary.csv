@@ -1,0 +1,13 @@
+radius,method,abstain,agrees with naming,contradicts naming,no naming support
+0,certified,17,1,5,1
+0,combined,21,3,0,0
+0,point,13,3,6,2
+15,certified,22,1,1,0
+15,combined,21,3,0,0
+15,point,13,3,6,2
+30,certified,22,1,1,0
+30,combined,20,4,0,0
+30,point,13,3,6,2
+60,certified,24,0,0,0
+60,combined,20,4,0,0
+60,point,13,3,6,2

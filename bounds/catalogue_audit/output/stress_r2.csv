@@ -1,0 +1,9 @@
+scenario,method,n,rejections,rate,ci_low,ci_high,mean_retained_pairs
+within_stratum_common_week_null,global_point,500,500,1.0,0.9926493899480923,1.0,0.0
+within_stratum_common_week_null,global_bound,500,493,0.986,0.9713683838166639,0.994353238929328,0.0
+within_stratum_common_week_null,strat_point,500,499,0.998,0.9889075231009973,0.9999493656659925,0.0
+within_stratum_common_week_null,strat_bound,500,130,0.26,0.2220688818887982,0.3007957785431391,0.0
+lag_dependent_reporting,global_point,500,339,0.678,0.6350819680484692,0.7187976085365174,1.982
+lag_dependent_reporting,global_bound,500,112,0.224,0.18817920250071266,0.2631206832433218,1.982
+lag_dependent_reporting,strat_point,500,239,0.478,0.43345858097497425,0.5228029784273683,1.982
+lag_dependent_reporting,strat_bound,500,33,0.066,0.045863357110587706,0.09144289861086782,1.982

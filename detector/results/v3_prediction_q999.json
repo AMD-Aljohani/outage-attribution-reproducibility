@@ -1,0 +1,162 @@
+{
+ "H60": {
+  "n_triggers": 20,
+  "n_eval": 17,
+  "mean_auc": {
+   "rate": 0.6763278265671487,
+   "seasonal": 0.6703791566554897,
+   "propensity": 0.6305624809612045,
+   "history": 0.6782832511260792,
+   "provider_known": 0.6751504332983334,
+   "scope_known": 0.6786426568400048,
+   "scope_fixed": 0.6725090945032051
+  },
+  "history": {
+   "n": 17,
+   "mean": 0.00790409447058953,
+   "ci90": [
+    -0.007445347159836577,
+    0.023328107474791575
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "provider_known": {
+   "n": 17,
+   "mean": 0.004771276642843649,
+   "ci90": [
+    -0.010579531200404927,
+    0.02124422441907207
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "scope_known": {
+   "n": 17,
+   "mean": 0.008263500184515108,
+   "ci90": [
+    -0.006294980785131027,
+    0.023125045375247167
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "scope_known_with_history": {
+   "n": 1
+  },
+  "scope_fixed": {
+   "n": 17,
+   "mean": 0.002129937847715254,
+   "ci90": [
+    0.0,
+    0.006389813543145763
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "scope_hist_rows": [
+   {
+    "tau": "2026-05-08 00:50",
+    "seasonal": 0.76,
+    "scope_known": 0.781,
+    "scope_fixed": 0.796
+   }
+  ],
+  "propensity": {
+   "n": 17,
+   "mean": -0.0398166756942853,
+   "ci90": [
+    -0.08777888705821738,
+    0.012932446764018207
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "seasonal_vs_rate": {
+   "n": 17,
+   "mean": -0.0059486699116590895,
+   "ci90": [
+    -0.02143756367429073,
+    0.0102243125671747
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "n_documented": 9,
+  "n_scope_hist": 1
+ },
+ "H120": {
+  "n_triggers": 20,
+  "n_eval": 18,
+  "mean_auc": {
+   "rate": 0.7021165197859067,
+   "seasonal": 0.7011825298521983,
+   "propensity": 0.6241367978492398,
+   "history": 0.6852250068793441,
+   "provider_known": 0.6783005407260455,
+   "scope_known": 0.6830304843844552,
+   "scope_fixed": 0.7018225889104083
+  },
+  "history": {
+   "n": 18,
+   "mean": -0.015957522972854226,
+   "ci90": [
+    -0.028304003629479813,
+    -0.005373070907971312
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "provider_known": {
+   "n": 18,
+   "mean": -0.02288198912615277,
+   "ci90": [
+    -0.04006075624901534,
+    -0.007874498253632347
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "scope_known": {
+   "n": 18,
+   "mean": -0.01815204546774304,
+   "ci90": [
+    -0.030553640738959456,
+    -0.007057987244947944
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "scope_known_with_history": {
+   "n": 1
+  },
+  "scope_fixed": {
+   "n": 18,
+   "mean": 0.0006400590582100371,
+   "ci90": [
+    0.0,
+    0.001920177174630111
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "scope_hist_rows": [
+   {
+    "tau": "2026-05-08 00:50",
+    "seasonal": 0.763,
+    "scope_known": 0.69,
+    "scope_fixed": 0.775
+   }
+  ],
+  "propensity": {
+   "n": 18,
+   "mean": -0.07704573200295857,
+   "ci90": [
+    -0.12085406888188194,
+    -0.03605135029482472
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "seasonal_vs_rate": {
+   "n": 18,
+   "mean": -0.0009339899337084431,
+   "ci90": [
+    -0.01618129689663999,
+    0.014929949044943732
+   ],
+   "verdict": "no meaningful gain"
+  },
+  "n_documented": 9,
+  "n_scope_hist": 1
+ }
+}

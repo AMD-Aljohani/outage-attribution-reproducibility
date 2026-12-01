@@ -1,0 +1,232 @@
+{
+ "0/point": {
+  "on_negative": 817,
+  "on_negative_days": 511,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.35166,
+  "on_uncertain": 91,
+  "verified_provider_correct": 13,
+  "verified_provider_wrong": 6
+ },
+ "0/certified": {
+  "on_negative": 284,
+  "on_negative_days": 195,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.14123,
+  "on_uncertain": 31,
+  "verified_provider_correct": 2,
+  "verified_provider_wrong": 2
+ },
+ "0/naming": {
+  "on_negative": 6,
+  "on_negative_days": 4,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.00593,
+  "on_uncertain": 54,
+  "verified_provider_correct": 15,
+  "verified_provider_wrong": 0
+ },
+ "0/combined": {
+  "on_negative": 0,
+  "on_negative_days": 0,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.00194,
+  "on_uncertain": 2,
+  "verified_provider_correct": 9,
+  "verified_provider_wrong": 0
+ },
+ "30/point": {
+  "on_negative": 1018,
+  "on_negative_days": 604,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.41261,
+  "on_uncertain": 117,
+  "verified_provider_correct": 15,
+  "verified_provider_wrong": 4
+ },
+ "30/certified": {
+  "on_negative": 302,
+  "on_negative_days": 207,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.14936,
+  "on_uncertain": 25,
+  "verified_provider_correct": 1,
+  "verified_provider_wrong": 1
+ },
+ "30/naming": {
+  "on_negative": 6,
+  "on_negative_days": 4,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.00593,
+  "on_uncertain": 56,
+  "verified_provider_correct": 17,
+  "verified_provider_wrong": 0
+ },
+ "30/combined": {
+  "on_negative": 0,
+  "on_negative_days": 0,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.00194,
+  "on_uncertain": 2,
+  "verified_provider_correct": 16,
+  "verified_provider_wrong": 0
+ },
+ "60/point": {
+  "on_negative": 1151,
+  "on_negative_days": 658,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.44785,
+  "on_uncertain": 135,
+  "verified_provider_correct": 15,
+  "verified_provider_wrong": 4
+ },
+ "60/certified": {
+  "on_negative": 286,
+  "on_negative_days": 200,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.14462,
+  "on_uncertain": 24,
+  "verified_provider_correct": 1,
+  "verified_provider_wrong": 1
+ },
+ "60/naming": {
+  "on_negative": 6,
+  "on_negative_days": 4,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.00593,
+  "on_uncertain": 59,
+  "verified_provider_correct": 18,
+  "verified_provider_wrong": 0
+ },
+ "60/combined": {
+  "on_negative": 0,
+  "on_negative_days": 0,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.00194,
+  "on_uncertain": 2,
+  "verified_provider_correct": 17,
+  "verified_provider_wrong": 0
+ },
+ "naming_errors_60": [
+  {
+   "incident": "6wlqmlpsn6by",
+   "source": "github",
+   "naming": "Microsoft",
+   "t0": "2024-05-02"
+  },
+  {
+   "incident": "glk7zblk7hwc",
+   "source": "atlassian",
+   "naming": "Microsoft",
+   "t0": "2024-06-27"
+  },
+  {
+   "incident": "npg2tf3t8jh3",
+   "source": "atlassian",
+   "naming": "Microsoft",
+   "t0": "2021-09-15"
+  },
+  {
+   "incident": "8psrz8ns6rzb",
+   "source": "atlassian",
+   "naming": "AWS",
+   "t0": "2022-09-15"
+  },
+  {
+   "incident": "2gkmr4r5x2r6",
+   "source": "atlassian",
+   "naming": "AWS",
+   "t0": "2022-09-15"
+  },
+  {
+   "incident": "ywnsg7d8f0ch",
+   "source": "atlassian",
+   "naming": "Microsoft",
+   "t0": "2021-09-15"
+  }
+ ],
+ "120/point": {
+  "on_negative": 1200,
+  "on_negative_days": 672,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.45697,
+  "on_uncertain": 140,
+  "verified_provider_correct": 15,
+  "verified_provider_wrong": 4
+ },
+ "120/certified": {
+  "on_negative": 251,
+  "on_negative_days": 178,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.12969,
+  "on_uncertain": 19,
+  "verified_provider_correct": 1,
+  "verified_provider_wrong": 0
+ },
+ "120/naming": {
+  "on_negative": 6,
+  "on_negative_days": 4,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.00593,
+  "on_uncertain": 63,
+  "verified_provider_correct": 18,
+  "verified_provider_wrong": 0
+ },
+ "120/combined": {
+  "on_negative": 0,
+  "on_negative_days": 0,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.00194,
+  "on_uncertain": 2,
+  "verified_provider_correct": 17,
+  "verified_provider_wrong": 0
+ },
+ "final/point": {
+  "on_negative": 1219,
+  "on_negative_days": 680,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.46218,
+  "on_uncertain": 141,
+  "verified_provider_correct": 15,
+  "verified_provider_wrong": 4
+ },
+ "final/certified": {
+  "on_negative": 238,
+  "on_negative_days": 170,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.12424,
+  "on_uncertain": 18,
+  "verified_provider_correct": 0,
+  "verified_provider_wrong": 0
+ },
+ "final/naming": {
+  "on_negative": 10,
+  "on_negative_days": 6,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.00767,
+  "on_uncertain": 76,
+  "verified_provider_correct": 19,
+  "verified_provider_wrong": 0
+ },
+ "final/combined": {
+  "on_negative": 0,
+  "on_negative_days": 0,
+  "negative_days": 1542,
+  "day_rate_upper95": 0.00194,
+  "on_uncertain": 2,
+  "verified_provider_correct": 18,
+  "verified_provider_wrong": 0
+ },
+ "verified_incidents": 24,
+ "distinct_upstream_events": 12,
+ "verified_by_source": {
+  "atlassian": 21,
+  "netlify": 2,
+  "chatgpt": 1
+ },
+ "verified_by_provider": {
+  "AWS": 14,
+  "Google": 6,
+  "Cloudflare": 4
+ }
+}

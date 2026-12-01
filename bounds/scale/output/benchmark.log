@@ -1,0 +1,13 @@
+256 independent exhaustive-grid comparisons passed.
+sparse 6 20
+sparse 12 20
+sparse 24 20
+sparse 48 20
+clustered 6 20
+clustered 12 20
+clustered 24 20
+clustered 48 20
+single_cluster 8 20
+single_cluster 12 20
+single_cluster 16 20
+single_cluster 24 20

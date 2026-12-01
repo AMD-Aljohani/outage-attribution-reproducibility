@@ -1,0 +1,22 @@
+{
+ "families": 532,
+ "posts": 15275,
+ "J": 60618,
+ "rho": 0.061342062193126025,
+ "tau": 50.0,
+ "subset": "hc",
+ "w": 60,
+ "threshold": {
+  "D1_hetero": 5.107283887908491,
+  "D2_pooled": 5.287760433201597,
+  "D3_rawcount": 20.0,
+  "D4_incident": 5.871546689669652
+ },
+ "n_declared": {
+  "D1_hetero": 176,
+  "D2_pooled": 179,
+  "D3_rawcount": 86,
+  "D4_incident": 195
+ },
+ "episodes": 12
+}

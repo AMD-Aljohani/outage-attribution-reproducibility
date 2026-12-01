@@ -1,0 +1,12 @@
+local 8 total/classified: 287 287
+local 16 total/classified: 598 598
+local 32 total/classified: 1185 1185
+local 48 total/classified: 1795 1795
+dense 8 total/classified: 600 600
+dense 16 total/classified: 2366 2293
+dense 32 total/classified: 9534 9283
+dense 48 total/classified: 21225 20446
+boundary 8 total/classified: 329 329
+boundary 16 total/classified: 1309 1280
+boundary 32 total/classified: 5296 5129
+boundary 48 total/classified: 11889 11520

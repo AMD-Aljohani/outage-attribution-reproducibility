@@ -1,0 +1,97 @@
+radius,cluster,text,n_possible,point,certified,combined
+0,E00,AWS,1,contradicts naming,contradicts naming,abstain
+0,E01,AWS,1,abstain,abstain,abstain
+0,E02,Microsoft,2,contradicts naming,abstain,abstain
+0,E03,Cloudflare,2,agrees with naming,abstain,agrees with naming
+0,E04,Cloudflare,1,abstain,abstain,abstain
+0,E05,abstain,1,no naming support,no naming support,abstain
+0,E06,Microsoft,1,contradicts naming,contradicts naming,abstain
+0,E07,AWS,1,abstain,abstain,abstain
+0,T0318,Microsoft,1,abstain,abstain,abstain
+0,T0326,abstain,1,abstain,abstain,abstain
+0,T0408,abstain,1,abstain,abstain,abstain
+0,T0415,abstain,2,no naming support,abstain,abstain
+0,T0422,abstain,1,abstain,abstain,abstain
+0,T0428,abstain,1,abstain,abstain,abstain
+0,E08,AWS,1,abstain,abstain,abstain
+0,T0601,abstain,1,abstain,abstain,abstain
+0,T0622,Cloudflare,1,agrees with naming,agrees with naming,agrees with naming
+0,T0710,abstain,1,abstain,abstain,abstain
+0,E09,AWS,1,contradicts naming,contradicts naming,abstain
+0,T0723,Microsoft,1,abstain,abstain,abstain
+0,E10,AWS,1,contradicts naming,contradicts naming,abstain
+0,T0901,Google,1,agrees with naming,abstain,agrees with naming
+0,E11,AWS,1,abstain,abstain,abstain
+0,T0916,Salesforce,1,contradicts naming,contradicts naming,abstain
+15,E00,AWS,2,contradicts naming,abstain,abstain
+15,E01,AWS,1,abstain,abstain,abstain
+15,E02,Microsoft,2,contradicts naming,abstain,abstain
+15,E03,Cloudflare,2,agrees with naming,abstain,agrees with naming
+15,E04,Cloudflare,1,abstain,abstain,abstain
+15,E05,abstain,1,no naming support,abstain,abstain
+15,E06,Microsoft,1,contradicts naming,abstain,abstain
+15,E07,AWS,1,abstain,abstain,abstain
+15,T0318,Microsoft,1,abstain,abstain,abstain
+15,T0326,abstain,1,abstain,abstain,abstain
+15,T0408,abstain,1,abstain,abstain,abstain
+15,T0415,abstain,2,no naming support,abstain,abstain
+15,T0422,abstain,1,abstain,abstain,abstain
+15,T0428,abstain,1,abstain,abstain,abstain
+15,E08,AWS,1,abstain,abstain,abstain
+15,T0601,abstain,1,abstain,abstain,abstain
+15,T0622,Cloudflare,1,agrees with naming,agrees with naming,agrees with naming
+15,T0710,abstain,1,abstain,abstain,abstain
+15,E09,AWS,1,contradicts naming,abstain,abstain
+15,T0723,Microsoft,1,abstain,abstain,abstain
+15,E10,AWS,1,contradicts naming,abstain,abstain
+15,T0901,Google,1,agrees with naming,abstain,agrees with naming
+15,E11,AWS,1,abstain,abstain,abstain
+15,T0916,Salesforce,1,contradicts naming,contradicts naming,abstain
+30,E00,AWS,2,contradicts naming,abstain,abstain
+30,E01,AWS,1,abstain,abstain,abstain
+30,E02,Microsoft,2,contradicts naming,abstain,abstain
+30,E03,Cloudflare,2,agrees with naming,abstain,agrees with naming
+30,E04,Cloudflare,1,abstain,abstain,agrees with naming
+30,E05,abstain,1,no naming support,abstain,abstain
+30,E06,Microsoft,2,contradicts naming,abstain,abstain
+30,E07,AWS,1,abstain,abstain,abstain
+30,T0318,Microsoft,1,abstain,abstain,abstain
+30,T0326,abstain,1,abstain,abstain,abstain
+30,T0408,abstain,1,abstain,abstain,abstain
+30,T0415,abstain,2,no naming support,abstain,abstain
+30,T0422,abstain,1,abstain,abstain,abstain
+30,T0428,abstain,1,abstain,abstain,abstain
+30,E08,AWS,1,abstain,abstain,abstain
+30,T0601,abstain,1,abstain,abstain,abstain
+30,T0622,Cloudflare,1,agrees with naming,agrees with naming,agrees with naming
+30,T0710,abstain,1,abstain,abstain,abstain
+30,E09,AWS,1,contradicts naming,abstain,abstain
+30,T0723,Microsoft,1,abstain,abstain,abstain
+30,E10,AWS,1,contradicts naming,abstain,abstain
+30,T0901,Google,1,agrees with naming,abstain,agrees with naming
+30,E11,AWS,1,abstain,abstain,abstain
+30,T0916,Salesforce,1,contradicts naming,contradicts naming,abstain
+60,E00,AWS,2,contradicts naming,abstain,abstain
+60,E01,AWS,1,abstain,abstain,abstain
+60,E02,Microsoft,3,contradicts naming,abstain,abstain
+60,E03,Cloudflare,2,agrees with naming,abstain,agrees with naming
+60,E04,Cloudflare,1,abstain,abstain,agrees with naming
+60,E05,abstain,1,no naming support,abstain,abstain
+60,E06,Microsoft,2,contradicts naming,abstain,abstain
+60,E07,AWS,1,abstain,abstain,abstain
+60,T0318,Microsoft,2,abstain,abstain,abstain
+60,T0326,abstain,1,abstain,abstain,abstain
+60,T0408,abstain,1,abstain,abstain,abstain
+60,T0415,abstain,2,no naming support,abstain,abstain
+60,T0422,abstain,1,abstain,abstain,abstain
+60,T0428,abstain,1,abstain,abstain,abstain
+60,E08,AWS,1,abstain,abstain,abstain
+60,T0601,abstain,1,abstain,abstain,abstain
+60,T0622,Cloudflare,1,agrees with naming,abstain,agrees with naming
+60,T0710,abstain,1,abstain,abstain,abstain
+60,E09,AWS,1,contradicts naming,abstain,abstain
+60,T0723,Microsoft,1,abstain,abstain,abstain
+60,E10,AWS,1,contradicts naming,abstain,abstain
+60,T0901,Google,1,agrees with naming,abstain,agrees with naming
+60,E11,AWS,1,abstain,abstain,abstain
+60,T0916,Salesforce,1,contradicts naming,abstain,abstain

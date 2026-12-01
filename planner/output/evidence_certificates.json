@@ -1,0 +1,1596 @@
+[
+  {
+    "archive": "original",
+    "variant": "public_record",
+    "demand": 1,
+    "target": [
+      0,
+      0
+    ],
+    "x": [
+      [
+        253180,
+        253240
+      ]
+    ],
+    "y": [
+      [
+        253105,
+        253165
+      ],
+      [
+        253195,
+        253255
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          null,
+          null
+        ]
+      }
+    ],
+    "status": "impossible",
+    "selected": null,
+    "cost": null,
+    "cuts": [],
+    "obstruction": {
+      "differences": [],
+      "origin": 253105,
+      "scale": 7,
+      "positive": {
+        "times": [
+          630,
+          0,
+          1050
+        ],
+        "matching": [
+          [
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          0
+        ]
+      },
+      "negative": {
+        "times": [
+          630,
+          0,
+          1050
+        ],
+        "matching": [
+          [
+            0,
+            1
+          ]
+        ],
+        "cover": [
+          0
+        ]
+      }
+    }
+  },
+  {
+    "archive": "original",
+    "variant": "public_record",
+    "demand": 2,
+    "target": [
+      0,
+      0
+    ],
+    "x": [
+      [
+        253180,
+        253240
+      ]
+    ],
+    "y": [
+      [
+        253105,
+        253165
+      ],
+      [
+        253195,
+        253255
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          null,
+          null
+        ]
+      }
+    ],
+    "status": "impossible",
+    "selected": null,
+    "cost": null,
+    "cuts": [],
+    "obstruction": {
+      "differences": [
+        1
+      ],
+      "origin": 253105,
+      "scale": 7,
+      "positive": {
+        "times": [
+          841,
+          1,
+          1050
+        ],
+        "matching": [
+          [
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          0
+        ]
+      },
+      "negative": {
+        "times": [
+          841,
+          0,
+          1050
+        ],
+        "matching": [
+          [
+            0,
+            1
+          ]
+        ],
+        "cover": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "archive": "original",
+    "variant": "qualified_diagnostic",
+    "demand": 1,
+    "target": [
+      0,
+      0
+    ],
+    "x": [
+      [
+        253180,
+        253240
+      ]
+    ],
+    "y": [
+      [
+        253105,
+        253165
+      ],
+      [
+        253195,
+        253255
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          null,
+          null
+        ]
+      },
+      {
+        "name": "linked_failed_operation",
+        "cost": 4,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          [
+            "Microsoft 365 service operation"
+          ],
+          [
+            "edge-path transport"
+          ]
+        ]
+      },
+      {
+        "name": "linked_independent_path_scope",
+        "cost": 7,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          [
+            "Microsoft regional service infrastructure"
+          ],
+          [
+            "Cloudflare Miami BGP/transit"
+          ]
+        ]
+      }
+    ],
+    "status": "identified",
+    "selected": [
+      5
+    ],
+    "cost": 4,
+    "cuts": [
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        1,
+        5,
+        6
+      ]
+    ]
+  },
+  {
+    "archive": "original",
+    "variant": "qualified_diagnostic",
+    "demand": 2,
+    "target": [
+      0,
+      0
+    ],
+    "x": [
+      [
+        253180,
+        253240
+      ]
+    ],
+    "y": [
+      [
+        253105,
+        253165
+      ],
+      [
+        253195,
+        253255
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          null,
+          null
+        ]
+      },
+      {
+        "name": "linked_failed_operation",
+        "cost": 4,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          [
+            "Microsoft 365 service operation"
+          ],
+          [
+            "edge-path transport"
+          ]
+        ]
+      },
+      {
+        "name": "linked_independent_path_scope",
+        "cost": 7,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          [
+            "Microsoft regional service infrastructure"
+          ],
+          [
+            "Cloudflare Miami BGP/transit"
+          ]
+        ]
+      }
+    ],
+    "status": "identified",
+    "selected": [
+      5,
+      6
+    ],
+    "cost": 11,
+    "cuts": [
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ]
+  },
+  {
+    "archive": "original",
+    "variant": "qualified_plus_unreported_source",
+    "demand": 1,
+    "target": [
+      0,
+      0
+    ],
+    "x": [
+      [
+        253180,
+        253240
+      ]
+    ],
+    "y": [
+      [
+        253105,
+        253165
+      ],
+      [
+        253195,
+        253255
+      ],
+      [
+        253180,
+        253240
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_3",
+        "cost": 2,
+        "clock": 3,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "name": "linked_failed_operation",
+        "cost": 4,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          [
+            "Microsoft 365 service operation"
+          ],
+          [
+            "edge-path transport"
+          ],
+          null
+        ]
+      },
+      {
+        "name": "linked_independent_path_scope",
+        "cost": 7,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          [
+            "Microsoft regional service infrastructure"
+          ],
+          [
+            "Cloudflare Miami BGP/transit"
+          ],
+          null
+        ]
+      }
+    ],
+    "status": "impossible",
+    "selected": null,
+    "cost": null,
+    "cuts": [],
+    "obstruction": {
+      "differences": [],
+      "origin": 253105,
+      "scale": 9,
+      "positive": {
+        "times": [
+          675,
+          0,
+          810,
+          675
+        ],
+        "matching": [
+          [
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          0
+        ]
+      },
+      "negative": {
+        "times": [
+          675,
+          0,
+          810,
+          675
+        ],
+        "matching": [
+          [
+            0,
+            2
+          ]
+        ],
+        "cover": [
+          0
+        ]
+      }
+    }
+  },
+  {
+    "archive": "original",
+    "variant": "qualified_plus_unreported_source",
+    "demand": 2,
+    "target": [
+      0,
+      0
+    ],
+    "x": [
+      [
+        253180,
+        253240
+      ]
+    ],
+    "y": [
+      [
+        253105,
+        253165
+      ],
+      [
+        253195,
+        253255
+      ],
+      [
+        253180,
+        253240
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_3",
+        "cost": 2,
+        "clock": 3,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "name": "linked_failed_operation",
+        "cost": 4,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          [
+            "Microsoft 365 service operation"
+          ],
+          [
+            "edge-path transport"
+          ],
+          null
+        ]
+      },
+      {
+        "name": "linked_independent_path_scope",
+        "cost": 7,
+        "clock": null,
+        "episode": 0,
+        "signatures": [
+          [
+            "Microsoft regional service infrastructure"
+          ],
+          [
+            "Cloudflare Miami BGP/transit"
+          ],
+          null
+        ]
+      }
+    ],
+    "status": "impossible",
+    "selected": null,
+    "cost": null,
+    "cuts": [],
+    "obstruction": {
+      "differences": [],
+      "origin": 253105,
+      "scale": 9,
+      "positive": {
+        "times": [
+          675,
+          0,
+          810,
+          675
+        ],
+        "matching": [
+          [
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          0
+        ]
+      },
+      "negative": {
+        "times": [
+          675,
+          0,
+          810,
+          675
+        ],
+        "matching": [
+          [
+            0,
+            2
+          ]
+        ],
+        "cover": [
+          0
+        ]
+      }
+    }
+  },
+  {
+    "archive": "later",
+    "variant": "public_record",
+    "demand": 1,
+    "target": [
+      1,
+      0
+    ],
+    "x": [
+      [
+        8130,
+        8190
+      ],
+      [
+        8280,
+        8340
+      ]
+    ],
+    "y": [
+      [
+        8250,
+        8310
+      ],
+      [
+        8274,
+        8334
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_3",
+        "cost": 2,
+        "clock": 3,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          null,
+          null
+        ]
+      }
+    ],
+    "status": "impossible",
+    "selected": null,
+    "cost": null,
+    "cuts": [],
+    "obstruction": {
+      "differences": [],
+      "origin": 8130,
+      "scale": 9,
+      "positive": {
+        "times": [
+          0,
+          1350,
+          1080,
+          1296
+        ],
+        "matching": [
+          [
+            1,
+            0
+          ]
+        ],
+        "cover": [
+          1
+        ]
+      },
+      "negative": {
+        "times": [
+          0,
+          1350,
+          1080,
+          1296
+        ],
+        "matching": [
+          [
+            1,
+            1
+          ]
+        ],
+        "cover": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "archive": "later",
+    "variant": "public_record",
+    "demand": 2,
+    "target": [
+      1,
+      0
+    ],
+    "x": [
+      [
+        8130,
+        8190
+      ],
+      [
+        8280,
+        8340
+      ]
+    ],
+    "y": [
+      [
+        8250,
+        8310
+      ],
+      [
+        8274,
+        8334
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_3",
+        "cost": 2,
+        "clock": 3,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          null,
+          null
+        ]
+      }
+    ],
+    "status": "impossible",
+    "selected": null,
+    "cost": null,
+    "cuts": [],
+    "obstruction": {
+      "differences": [],
+      "origin": 8130,
+      "scale": 9,
+      "positive": {
+        "times": [
+          0,
+          1350,
+          1080,
+          1296
+        ],
+        "matching": [
+          [
+            1,
+            0
+          ]
+        ],
+        "cover": [
+          1
+        ]
+      },
+      "negative": {
+        "times": [
+          0,
+          1350,
+          1080,
+          1296
+        ],
+        "matching": [
+          [
+            1,
+            1
+          ]
+        ],
+        "cover": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "archive": "later",
+    "variant": "qualified_diagnostic",
+    "demand": 1,
+    "target": [
+      1,
+      0
+    ],
+    "x": [
+      [
+        8130,
+        8190
+      ],
+      [
+        8280,
+        8340
+      ]
+    ],
+    "y": [
+      [
+        8250,
+        8310
+      ],
+      [
+        8274,
+        8334
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_3",
+        "cost": 2,
+        "clock": 3,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          null,
+          null
+        ]
+      },
+      {
+        "name": "linked_failed_operation",
+        "cost": 4,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          [
+            "purge-by-URL operation"
+          ],
+          [
+            "independently verified non-purge control operation"
+          ]
+        ]
+      },
+      {
+        "name": "linked_independent_path_scope",
+        "cost": 7,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          [
+            "Amsterdam cache purge path"
+          ],
+          [
+            "EU Dashboard/API control services"
+          ]
+        ]
+      }
+    ],
+    "status": "identified",
+    "selected": [
+      6
+    ],
+    "cost": 4,
+    "cuts": [
+      [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      [
+        1,
+        3,
+        6,
+        7
+      ],
+      [
+        3,
+        6,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ]
+  },
+  {
+    "archive": "later",
+    "variant": "qualified_diagnostic",
+    "demand": 2,
+    "target": [
+      1,
+      0
+    ],
+    "x": [
+      [
+        8130,
+        8190
+      ],
+      [
+        8280,
+        8340
+      ]
+    ],
+    "y": [
+      [
+        8250,
+        8310
+      ],
+      [
+        8274,
+        8334
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_3",
+        "cost": 2,
+        "clock": 3,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          null,
+          null
+        ]
+      },
+      {
+        "name": "linked_failed_operation",
+        "cost": 4,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          [
+            "purge-by-URL operation"
+          ],
+          [
+            "independently verified non-purge control operation"
+          ]
+        ]
+      },
+      {
+        "name": "linked_independent_path_scope",
+        "cost": 7,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          [
+            "Amsterdam cache purge path"
+          ],
+          [
+            "EU Dashboard/API control services"
+          ]
+        ]
+      }
+    ],
+    "status": "identified",
+    "selected": [
+      6,
+      7
+    ],
+    "cost": 11,
+    "cuts": [
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ]
+  },
+  {
+    "archive": "later",
+    "variant": "qualified_plus_unreported_source",
+    "demand": 1,
+    "target": [
+      1,
+      0
+    ],
+    "x": [
+      [
+        8130,
+        8190
+      ],
+      [
+        8280,
+        8340
+      ]
+    ],
+    "y": [
+      [
+        8250,
+        8310
+      ],
+      [
+        8274,
+        8334
+      ],
+      [
+        8280,
+        8340
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_3",
+        "cost": 2,
+        "clock": 3,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_4",
+        "cost": 1,
+        "clock": 4,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "name": "linked_failed_operation",
+        "cost": 4,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          [
+            "purge-by-URL operation"
+          ],
+          [
+            "independently verified non-purge control operation"
+          ],
+          null
+        ]
+      },
+      {
+        "name": "linked_independent_path_scope",
+        "cost": 7,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          [
+            "Amsterdam cache purge path"
+          ],
+          [
+            "EU Dashboard/API control services"
+          ],
+          null
+        ]
+      }
+    ],
+    "status": "impossible",
+    "selected": null,
+    "cost": null,
+    "cuts": [],
+    "obstruction": {
+      "differences": [],
+      "origin": 8130,
+      "scale": 11,
+      "positive": {
+        "times": [
+          0,
+          1650,
+          1320,
+          1584,
+          1650
+        ],
+        "matching": [
+          [
+            1,
+            0
+          ]
+        ],
+        "cover": [
+          1
+        ]
+      },
+      "negative": {
+        "times": [
+          0,
+          1650,
+          1320,
+          1584,
+          1650
+        ],
+        "matching": [
+          [
+            1,
+            2
+          ]
+        ],
+        "cover": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "archive": "later",
+    "variant": "qualified_plus_unreported_source",
+    "demand": 2,
+    "target": [
+      1,
+      0
+    ],
+    "x": [
+      [
+        8130,
+        8190
+      ],
+      [
+        8280,
+        8340
+      ]
+    ],
+    "y": [
+      [
+        8250,
+        8310
+      ],
+      [
+        8274,
+        8334
+      ],
+      [
+        8280,
+        8340
+      ]
+    ],
+    "a": -60,
+    "b": 120,
+    "menu": [
+      {
+        "name": "clock_0",
+        "cost": 1,
+        "clock": 0,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_1",
+        "cost": 2,
+        "clock": 1,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_2",
+        "cost": 1,
+        "clock": 2,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_3",
+        "cost": 2,
+        "clock": 3,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "clock_4",
+        "cost": 1,
+        "clock": 4,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "upstream_status_read",
+        "cost": 1,
+        "clock": null,
+        "episode": null,
+        "signatures": []
+      },
+      {
+        "name": "unlinked_scope_notes",
+        "cost": 2,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "name": "linked_failed_operation",
+        "cost": 4,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          [
+            "purge-by-URL operation"
+          ],
+          [
+            "independently verified non-purge control operation"
+          ],
+          null
+        ]
+      },
+      {
+        "name": "linked_independent_path_scope",
+        "cost": 7,
+        "clock": null,
+        "episode": 1,
+        "signatures": [
+          [
+            "Amsterdam cache purge path"
+          ],
+          [
+            "EU Dashboard/API control services"
+          ],
+          null
+        ]
+      }
+    ],
+    "status": "impossible",
+    "selected": null,
+    "cost": null,
+    "cuts": [],
+    "obstruction": {
+      "differences": [],
+      "origin": 8130,
+      "scale": 11,
+      "positive": {
+        "times": [
+          0,
+          1650,
+          1320,
+          1584,
+          1650
+        ],
+        "matching": [
+          [
+            1,
+            0
+          ]
+        ],
+        "cover": [
+          1
+        ]
+      },
+      "negative": {
+        "times": [
+          0,
+          1650,
+          1320,
+          1584,
+          1650
+        ],
+        "matching": [
+          [
+            1,
+            2
+          ]
+        ],
+        "cover": [
+          1
+        ]
+      }
+    }
+  }
+]

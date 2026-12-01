@@ -1,0 +1,11 @@
+archive,episode,group,min_count,max_count
+original,6,C06+P06,1,1
+original,6,C06,0,1
+original,6,P06,0,1
+original,6,after excluding C06,0,1
+original,6,after excluding P06,0,1
+later,6,xsgbfncq7of7+iysf3fasf7wn,1,1
+later,6,xsgbfncq7of7,0,1
+later,6,iysf3fasf7wn,0,1
+later,6,after excluding xsgbfncq7of7,1,1
+later,6,after excluding iysf3fasf7wn,0,1

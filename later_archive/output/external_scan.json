@@ -1,0 +1,26 @@
+[
+  {
+    "variant": "all_feeds",
+    "roster": 35,
+    "downstream_records": 181,
+    "downstream_reporting_feeds": 24,
+    "upstream_records": 55,
+    "upstream_reporting_feeds": 2,
+    "observed_max": 4,
+    "rank": 0.9836,
+    "permissive": 11,
+    "detected": 0
+  },
+  {
+    "variant": "without_rss",
+    "roster": 34,
+    "downstream_records": 181,
+    "downstream_reporting_feeds": 24,
+    "upstream_records": 54,
+    "upstream_reporting_feeds": 1,
+    "observed_max": 4,
+    "rank": 0.9828,
+    "permissive": 11,
+    "detected": 0
+  }
+]

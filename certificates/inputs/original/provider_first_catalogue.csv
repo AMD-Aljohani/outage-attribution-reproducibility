@@ -1,0 +1,11 @@
+id,provider,onset_low_utc,onset_high_utc,mechanism,source,index,legacy_id
+P00,CF,2025-08-21 16:27,2025-08-21 16:27,interconnect congestion,https://blog.cloudflare.com/cloudflare-incident-on-august-21-2025/,https://blog.cloudflare.com/tag/post-mortem/,C00
+P01,CF,2025-09-12 17:57,2025-09-12 17:57,dashboard/API overload,https://blog.cloudflare.com/deep-dive-into-cloudflares-sept-12-dashboard-and-api-outage/,https://blog.cloudflare.com/tag/post-mortem/,C01
+P02,AWS,2025-10-20 06:48,2025-10-20 06:48,DynamoDB DNS,https://aws.amazon.com/message/101925/,https://aws.amazon.com/premiumsupport/technology/pes/,C02
+P03,CF,2025-11-18 11:20,2025-11-18 11:20,global edge configuration,https://blog.cloudflare.com/18-november-2025-outage/,https://blog.cloudflare.com/tag/post-mortem/,C04
+P04,CF,2025-12-05 08:47,2025-12-05 08:47,global edge configuration,https://blog.cloudflare.com/5-december-2025-outage/,https://blog.cloudflare.com/tag/post-mortem/,C05
+P05,CF,2026-01-07 23:48,2026-01-08 18:19,DNS record ordering; rollout-to-declaration proxy,https://blog.cloudflare.com/cname-a-record-order-dns-standards/,https://blog.cloudflare.com/tag/post-mortem/,
+P06,CF,2026-01-22 20:25,2026-01-22 20:25,Miami BGP route leak,https://blog.cloudflare.com/route-leak-incident-january-22-2026/,https://blog.cloudflare.com/tag/post-mortem/,
+P07,CF,2026-02-20 17:48,2026-02-20 17:56,BYOIP withdrawals; narrative vs timeline,https://blog.cloudflare.com/cloudflare-outage-february-20-2026/,https://blog.cloudflare.com/tag/post-mortem/,C07
+P08,GCE,2026-08-20 15:00,2026-08-20 15:00,us-west1 network congestion,https://status.cloud.google.com/incidents/utF3FMFdQfwBzJcGG6vf,https://status.cloud.google.com/products/L3ggmi3Jy4xJmgodFA9K/history,C14
+P09,GCE,2026-09-01 14:41,2026-09-01 14:42,us-central1 fabric isolation; report vs dashboard,https://status.cloud.google.com/incidents/J5ia5t9p3g9Q5Wi7r8Ev,https://status.cloud.google.com/products/L3ggmi3Jy4xJmgodFA9K/history,C15

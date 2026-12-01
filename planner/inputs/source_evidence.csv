@@ -1,0 +1,7 @@
+case,record,what_the_public_record_supports,url
+January,Microsoft MO1221364,Multi-service Microsoft 365 disruption and reported UTC timing from a publicly relayed provider notice,https://groups.google.com/g/a-pl/c/53n5wfcRuhQ
+January,Cloudflare Miami route leak,BGP route leak and loss or latency for affected traffic from Miami,https://blog.cloudflare.com/route-leak-incident-january-22-2026/
+January,Reuters independent reporting,Reported Microsoft disruption and user reports with no downstream dependency ID,https://www.reuters.com/technology/microsoft-365-down-thousands-users-downdetector-shows-2026-01-22/
+November,Cloudflare Amsterdam cache purge,Delayed single-file purge by URL via Dashboard or API at Amsterdam,https://www.cloudflarestatus.com/incidents/xsgbfncq7of7
+November,Cloudflare Dashboard and API EU,EU Dashboard and associated API issues with onset 18:24 UTC,https://www.cloudflarestatus.com/incidents/iysf3fasf7wn
+November,Supabase gateway disruption,Unnamed upstream provider affected customer gateways 18:00 to 18:20 UTC with dropped requests or HTTP 555,https://status.supabase.com/incidents/01M7XA6SG5X8V4AH2PW2SKZ9VB

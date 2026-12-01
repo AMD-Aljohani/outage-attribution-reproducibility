@@ -1,0 +1,18 @@
+512 exhaustive fixed graphs passed
+144 rational-grid edge-role and 432 group-extrema cases passed
+All directly queried role counts: {'required': 14, 'optional': 319, 'never_optimal': 3} SMT queries: 1472
+100 four-by-four exhaustive oracle cases passed
+360 two-world evidence checks passed: {True: 204, False: 156}
+50 archive configurations and 447 pair roles matched exhaustive enumeration
+{'archive': 'original', 'episode': 6, 'group': 'C06+P06', 'min_count': 1, 'max_count': 1}
+{'archive': 'original', 'episode': 6, 'group': 'C06', 'min_count': 0, 'max_count': 1}
+{'archive': 'original', 'episode': 6, 'group': 'P06', 'min_count': 0, 'max_count': 1}
+{'archive': 'original', 'episode': 6, 'group': 'after excluding C06', 'min_count': 0, 'max_count': 1}
+{'archive': 'original', 'episode': 6, 'group': 'after excluding P06', 'min_count': 0, 'max_count': 1}
+{'archive': 'later', 'episode': 6, 'group': 'xsgbfncq7of7+iysf3fasf7wn', 'min_count': 1, 'max_count': 1}
+{'archive': 'later', 'episode': 6, 'group': 'xsgbfncq7of7', 'min_count': 0, 'max_count': 1}
+{'archive': 'later', 'episode': 6, 'group': 'iysf3fasf7wn', 'min_count': 0, 'max_count': 1}
+{'archive': 'later', 'episode': 6, 'group': 'after excluding xsgbfncq7of7', 'min_count': 1, 'max_count': 1}
+{'archive': 'later', 'episode': 6, 'group': 'after excluding iysf3fasf7wn', 'min_count': 0, 'max_count': 1}
+two-world tests: 12 ambiguous: 12
+22 serialized certificates passed exact arithmetic verification

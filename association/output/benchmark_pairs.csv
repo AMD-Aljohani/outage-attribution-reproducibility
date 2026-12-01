@@ -1,0 +1,16 @@
+cluster,kind,event,providers,channel,documentation,role_r30,nominal_match,support_mention,support_attr,support_cause,competitor_mention,competitor_attr,competitor_cause,uncatalogued_families,evidence_label,source
+E00,D1 episode,C00,Cloudflare|AWS,index,provider report,required,True,3,2,0,0,0,0,0,supported,https://blog.cloudflare.com/cloudflare-incident-on-august-21-2025/
+E01,D1 episode,C02,AWS,index,provider report,optional,True,92,90,49,1,0,0,2,supported,https://aws.amazon.com/message/101925/
+E02,D1 episode,C03,Microsoft,legacy,provider report (Azure PIR YKYN-BWZ),optional,True,13,14,5,2,2,1,1,supported,https://azure.status.microsoft/en-us/status/history/
+E03,D1 episode,C04,Cloudflare,index,provider report,optional,True,59,56,23,1,1,1,1,supported,https://blog.cloudflare.com/18-november-2025-outage/
+E04,D1 episode,C05,Cloudflare,index,provider report,optional,True,22,22,14,0,0,0,1,supported,https://blog.cloudflare.com/5-december-2025-outage/
+E06,D1 episode,C06,Microsoft,legacy,"provider notice MO1221364, public relay",optional,True,14,12,5,0,0,0,2,supported,https://groups.google.com/g/a-pl/c/53n5wfcRuhQ
+E06,D1 episode,C18,Cloudflare,index,provider report,optional,False,0,0,0,14,12,5,2,conflicting,https://blog.cloudflare.com/route-leak-incident-january-22-2026/
+E07,D1 episode,C08,AWS,legacy,provider status via press,optional,True,9,9,2,0,0,0,0,supported,https://www.meed.com/amazon-data-centre-hit-highlights-sector-vulnerabilities
+E08,D1 episode,C09,AWS,legacy,provider status via press,required,True,12,11,2,0,0,0,2,supported,https://www.theregister.com/off-prem/2026/05/08/aws-warns-of-ec2-impairment-as-power-loss-hits-notorious-us-east-1-region/5235509
+T0622,sub-threshold trigger,C10,Cloudflare,legacy,provider status,required,True,4,4,1,0,0,0,0,supported,https://www.cloudflarestatus.com/incidents/v3yl7jqmqj51
+E09,D1 episode,C11,AWS,legacy,provider status via press,optional,True,4,6,3,0,0,0,0,supported,https://blog.incidenthub.cloud/aws-cloudfront-outage-jul-16-2026
+T0723,sub-threshold trigger,C12,Microsoft,legacy,provider report (Azure PIR ZJV6-SGG) via press,required,True,8,7,4,0,0,0,0,supported,https://www.networkworld.com/article/4201168/microsoft-explains-why-its-west-us-azure-and-cloud-services-failed.html
+E10,D1 episode,C13,AWS,legacy,provider status via press,optional,True,4,4,3,0,0,0,1,supported,https://blog.incidenthub.cloud/aws-us-west-2-outage-jul-24-2026
+T0901,sub-threshold trigger,C15,Google,index,provider report,optional,True,8,7,4,1,1,0,0,supported,https://status.cloud.google.com/incidents/J5ia5t9p3g9Q5Wi7r8Ev
+T0916,sub-threshold trigger,C16,Salesforce,legacy,provider status via press,required,True,7,7,4,1,1,0,0,supported,https://cxtoday.com/salesforce-outage-chaos-the-week-uptime-lost-its-impact

@@ -1,0 +1,13 @@
+ep,start,provider,scope,documentation,doc_start_utc,members,members_naming,text_names
+0,2025-08-21 16:40,Cloudflare/AWS,interconnect,provider report,16:27,30,3,AWS
+1,2025-10-20 06:10,AWS,us-east-1,provider report,06:48,201,92,AWS
+2,2025-10-29 15:10,Microsoft,Front Door,provider report,15:45,43,13,Microsoft
+3,2025-11-18 10:50,Cloudflare,global edge,provider report,11:20,128,59,Cloudflare
+4,2025-12-05 08:00,Cloudflare,global edge,provider report,08:47,57,22,Cloudflare
+5,2026-01-05 13:20,--,--,none,--,11,0,unattributed
+6,2026-01-22 20:10,Microsoft,Microsoft 365,provider status via press,18:55,24,14,Microsoft
+7,2026-03-01 12:20,AWS,me-central-1,provider status via press,12:30,17,9,AWS
+8,2026-05-07 23:40,AWS,us-east-1,provider status via press,23:20,45,12,AWS
+9,2026-07-16 07:40,AWS,CloudFront,provider status via press,07:45,22,4,AWS
+10,2026-07-24 10:30,AWS,us-west-2,provider status via press,10:55,31,4,AWS
+11,2026-09-03 21:10,--,--,none (text only: AWS us-west-2),--,28,4,AWS

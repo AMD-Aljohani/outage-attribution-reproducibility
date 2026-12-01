@@ -1,0 +1,6 @@
+radius_min,episodes,upstream,necessary,midpoint,sharp_lower,sharp_upper,universal_pairs
+0,11,4,2,2,2,2,2
+15,11,4,2,2,2,2,2
+30,11,4,1,2,1,2,1
+60,11,4,0,2,0,2,0
+120,11,4,0,2,0,2,0

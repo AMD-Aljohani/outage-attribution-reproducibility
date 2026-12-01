@@ -1,0 +1,25 @@
+cluster,kind,members,possible,temporal_point,temporal_certified,temporal_nonmaximal,text,combined
+E00,D1 episode,30,C00,C00,C00,abstain,AWS,C00
+E01,D1 episode,201,C02,C02,abstain,abstain,AWS,C02
+E02,D1 episode,43,C03,C03,abstain,abstain,Microsoft,C03
+E03,D1 episode,128,C04,C04,abstain,abstain,Cloudflare,C04
+E04,D1 episode,57,C05,C05,abstain,abstain,Cloudflare,C05
+E05,D1 episode,11,,none,abstain,abstain,abstain,abstain
+E06,D1 episode,24,C06;C18,C06,abstain,abstain,Microsoft,C06
+E07,D1 episode,17,C08,C08,abstain,abstain,AWS,C08
+T0318,sub-threshold trigger,14,,none,abstain,abstain,Microsoft,abstain
+T0326,sub-threshold trigger,13,,none,abstain,abstain,abstain,abstain
+T0408,sub-threshold trigger,14,,none,abstain,abstain,abstain,abstain
+T0415,sub-threshold trigger,13,,none,abstain,abstain,abstain,abstain
+T0422,sub-threshold trigger,13,,none,abstain,abstain,abstain,abstain
+T0428,sub-threshold trigger,19,,none,abstain,abstain,abstain,abstain
+E08,D1 episode,45,C09,C09,C09,abstain,AWS,C09
+T0601,sub-threshold trigger,21,,none,abstain,abstain,abstain,abstain
+T0622,sub-threshold trigger,27,C10,C10,C10,abstain,Cloudflare,C10
+T0710,sub-threshold trigger,23,,none,abstain,abstain,abstain,abstain
+E09,D1 episode,22,C11,C11,abstain,abstain,AWS,C11
+T0723,sub-threshold trigger,29,C12,C12,C12,abstain,Microsoft,C12
+E10,D1 episode,31,C13,C13,abstain,abstain,AWS,C13
+T0901,sub-threshold trigger,35,C15,C15,abstain,abstain,Google,C15
+E11,D1 episode,28,,none,abstain,abstain,AWS,abstain
+T0916,sub-threshold trigger,27,C16,C16,C16,abstain,Salesforce,C16

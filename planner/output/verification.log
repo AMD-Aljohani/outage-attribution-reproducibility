@@ -1,0 +1,2 @@
+196 exhaustive optimization checks passed {1: {'identified': 79, 'impossible': 19}, 2: {'identified': 64, 'impossible': 34}}
+Wildcard non-resolution and timeout abstention checked.

@@ -1,0 +1,53 @@
+2010 windows matched the independent brute-force count
+[
+  {
+    "radius_min": 0,
+    "episodes": 11,
+    "upstream": 4,
+    "necessary": 2,
+    "midpoint": 2,
+    "sharp_lower": 2,
+    "sharp_upper": 2,
+    "universal_pairs": 2
+  },
+  {
+    "radius_min": 15,
+    "episodes": 11,
+    "upstream": 4,
+    "necessary": 2,
+    "midpoint": 2,
+    "sharp_lower": 2,
+    "sharp_upper": 2,
+    "universal_pairs": 2
+  },
+  {
+    "radius_min": 30,
+    "episodes": 11,
+    "upstream": 4,
+    "necessary": 1,
+    "midpoint": 2,
+    "sharp_lower": 1,
+    "sharp_upper": 2,
+    "universal_pairs": 1
+  },
+  {
+    "radius_min": 60,
+    "episodes": 11,
+    "upstream": 4,
+    "necessary": 0,
+    "midpoint": 2,
+    "sharp_lower": 0,
+    "sharp_upper": 2,
+    "universal_pairs": 0
+  },
+  {
+    "radius_min": 120,
+    "episodes": 11,
+    "upstream": 4,
+    "necessary": 0,
+    "midpoint": 2,
+    "sharp_lower": 0,
+    "sharp_upper": 2,
+    "universal_pairs": 0
+  }
+]

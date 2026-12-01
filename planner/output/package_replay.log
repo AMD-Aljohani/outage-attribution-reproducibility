@@ -1,0 +1,89 @@
+196 exhaustive optimization checks passed {1: {'identified': 79, 'impossible': 19}, 2: {'identified': 64, 'impossible': 34}}
+Wildcard non-resolution and timeout abstention checked.
+{'archive': 'original', 'variant': 'public_record', 'erasures': 0, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'original', 'variant': 'public_record', 'erasures': 1, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': 'clock_1'}
+{'archive': 'original', 'variant': 'qualified_diagnostic', 'erasures': 0, 'status': 'identified', 'cost': 4, 'actions': 'linked_failed_operation', 'certificate': ''}
+{'archive': 'original', 'variant': 'qualified_diagnostic', 'erasures': 1, 'status': 'identified', 'cost': 11, 'actions': 'linked_failed_operation;linked_independent_path_scope', 'certificate': ''}
+{'archive': 'original', 'variant': 'qualified_plus_unreported_source', 'erasures': 0, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'original', 'variant': 'qualified_plus_unreported_source', 'erasures': 1, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'later', 'variant': 'public_record', 'erasures': 0, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'later', 'variant': 'public_record', 'erasures': 1, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'later', 'variant': 'qualified_diagnostic', 'erasures': 0, 'status': 'identified', 'cost': 4, 'actions': 'linked_failed_operation', 'certificate': ''}
+{'archive': 'later', 'variant': 'qualified_diagnostic', 'erasures': 1, 'status': 'identified', 'cost': 11, 'actions': 'linked_failed_operation;linked_independent_path_scope', 'certificate': ''}
+{'archive': 'later', 'variant': 'qualified_plus_unreported_source', 'erasures': 0, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'later', 'variant': 'qualified_plus_unreported_source', 'erasures': 1, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'original', 'model': 'episode_capacity_2', 'group_min': 1, 'group_max': 2}
+{'archive': 'original', 'model': 'upstream_capacity_2', 'group_min': 1, 'group_max': 1}
+{'archive': 'later', 'model': 'episode_capacity_2', 'group_min': 1, 'group_max': 2}
+{'archive': 'later', 'model': 'upstream_capacity_2', 'group_min': 1, 'group_max': 1}
+8 public/unknown-source impossibility witnesses and 4 conditional cost lower bounds verified
+4 conditional real-case plans checked against exhaustive feasible graphs and matchings.
+events.csv: OK
+sources.csv: OK
+[
+  {
+    "scenario": "ledger",
+    "archived_minute": 8426,
+    "substituted_minute": 8280,
+    "peak": 4,
+    "rank": 0.9836,
+    "n_detected": 0,
+    "radius_min": 30,
+    "episodes": 11,
+    "upstream": 55,
+    "necessary": 2,
+    "midpoint": 6,
+    "sharp_lower": 2,
+    "sharp_upper": 9,
+    "universal_pairs": 1,
+    "nov20": [
+      {
+        "start_minute": 8160,
+        "end_minute": 8230,
+        "peak": 3,
+        "start_utc": "2026-11-20T16:00:00+00:00",
+        "end_utc": "2026-11-20T17:10:00+00:00"
+      },
+      {
+        "start_minute": 8310,
+        "end_minute": 8460,
+        "peak": 4,
+        "start_utc": "2026-11-20T18:30:00+00:00",
+        "end_utc": "2026-11-20T21:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "scenario": "single_impact_start",
+    "archived_minute": 8426,
+    "substituted_minute": 8280,
+    "peak": 4,
+    "rank": 0.9794,
+    "n_detected": 0,
+    "radius_min": 30,
+    "episodes": 11,
+    "upstream": 55,
+    "necessary": 2,
+    "midpoint": 6,
+    "sharp_lower": 2,
+    "sharp_upper": 9,
+    "universal_pairs": 1,
+    "nov20": [
+      {
+        "start_minute": 8160,
+        "end_minute": 8230,
+        "peak": 3,
+        "start_utc": "2026-11-20T16:00:00+00:00",
+        "end_utc": "2026-11-20T17:10:00+00:00"
+      },
+      {
+        "start_minute": 8310,
+        "end_minute": 8440,
+        "peak": 3,
+        "start_utc": "2026-11-20T18:30:00+00:00",
+        "end_utc": "2026-11-20T20:40:00+00:00"
+      }
+    ]
+  }
+]
+Case decisions, optimal costs, capacity bounds and clock-rescan output agree.

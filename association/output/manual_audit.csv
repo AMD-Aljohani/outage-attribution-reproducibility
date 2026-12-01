@@ -1,0 +1,66 @@
+sample,cluster,slug,id,judgement
+named,E01,guidewire,39shb3rpj3jf,outage attribution
+named,E03,dronedeploy,4spprldnbyp0,outage attribution
+named,E01,infoblox,fp8n0dz10ztz,outage attribution
+named,E01,panther-labs,r87dk407ql5z,outage attribution
+named,T0622,blend,y6p3k2n3fm58,outage attribution
+named,E01,gladly,9z7mxswmc39c,outage attribution
+named,E01,aptible,2qpxgjdll669,outage attribution
+named,E11,acquia,gxyd7zy40xg4,outage attribution
+named,T0723,sumo-logic-us1,j3t3fdqdzrl4,outage attribution
+named,E01,guidewire,1tn66ytt5fpr,outage attribution
+named,E03,liferay,jftjkgdfzm7y,outage attribution
+named,E03,anchor-host,kkc2v0lfxrp1,outage attribution
+named,E01,bitpanda,l64ttr3b1032,outage attribution
+named,E01,instaclustr,4jqxdbclhnb8,outage attribution
+named,E04,squiz,794xd9z6b47h,outage attribution
+named,E01,mode,5b6mfvrq9lqn,outage attribution
+named,T0723,ellucian,g5jzyvt44qvp,outage attribution
+named,E01,zenqms,kjctv0f27d8h,outage attribution
+named,T0622,gladly,z9lq05bbpj6j,outage attribution
+named,E03,alloy,r9cz5hvxp0jh,outage attribution
+named,E01,surveymonkey,bm85b8dksjx3,outage attribution
+named,E01,squiz,zrvy8xszd5k9,outage attribution
+named,E07,snowflake,rby2mg3mxmvp,outage attribution
+named,E03,snaplogic,tyw4np0fgc4v,outage attribution
+named,E08,mongodb-2,bxbs9mwt4wpc,outage attribution
+named,E08,planetscale,01KR2P9RRDHMCTN2R364G6BC54,references provider event; states no impact
+named,E01,forcepoint-one,8k01f6l8z95f,outage attribution
+named,E01,smugmug,cj7xmrp5h785,outage attribution
+named,E02,actionstep,4wvgv9gngtps,outage attribution
+named,E03,servebolt,sh7tt3r5fdsb,outage attribution
+named,E04,cloudways,x9d8vmxx8226,outage attribution
+named,E01,playvox,48z4dfs5cyxd,outage attribution
+named,T0916,workato,77f82fc73r8n,outage attribution
+named,E03,huntress,042wmw8yvd1s,outage attribution
+named,E01,apollo,01K818SYSDHB167J1SN5ZJ5HJ6,outage attribution
+named,T0916,gainsight,hp44g288m3tl,outage attribution
+named,E04,gitbook,01KBPWHZPKG8Z7W17FZG76XEP3,outage attribution
+named,E07,red-hat,0lhzm5zhtzrn,outage attribution
+named,E03,confluence,g608c79zrf38,outage attribution
+named,T0916,datto,xfnjrs5qr76p,outage attribution
+not named,T0622,opengov-inc,3r32psfbh01z,no upstream information
+not named,T0415,calendly,01KP8VQQ16VT9E5T1ZEX841A1M,uncatalogued service named
+not named,T0723,acquia,jd4lhvks1ns8,no upstream information
+not named,T0428,hiver,8hl7njt3t236,no upstream information
+not named,T0428,zoominfo,s6xvx6ttqrvc,no upstream information
+not named,E11,ionos-2,7mjvvvsp542k,no upstream information
+not named,E06,red-hat,c1j3bzfkw9q3,no upstream information
+not named,E11,grafana,lv9wsn3ksb79,no upstream information
+not named,E07,dongee,01KJMWJZHAN2NAWV5NR2B5FK0A,no upstream information
+not named,E03,seravo,s778n3w1y0xf,provider named with misspelling (missed by lexicon)
+not named,T0723,blend,6133yj22lys8,no upstream information
+not named,T0622,linear,01KVQZ30JD7XNKMC0R6T7SCENW,no upstream information
+not named,E04,webflow,9j0v5nj4x9w7,"unnamed upstream, CDN or third-party vendor"
+not named,E02,teamviewer,w8m06zv6g8ll,no upstream information
+not named,T0415,bitpanda,hskybk41w9ny,no upstream information
+not named,E03,squiz,k26qqv6y7jpt,"unnamed upstream, CDN or third-party vendor"
+not named,T0622,fireblocks,fxmmqzsmx6kd,no upstream information
+not named,E01,eset,n9hthcwq9djm,no upstream information
+not named,E08,sumo-logic-us1,frdt098r0gxc,no upstream information
+not named,T0901,meridianlink,nk5kx0wj26wm,no upstream information
+not named,E01,project44,wtbqlt4t1gvp,no upstream information
+not named,E01,divio,xv1bdks2pfcc,no upstream information
+not named,E03,zoominfo,3wvh3htjnm12,"unnamed upstream, CDN or third-party vendor"
+not named,E02,vs-app-center,ypxst9993cxx,no upstream information
+not named,T0622,timeclock-plus,g19r39vm1mkf,no upstream information

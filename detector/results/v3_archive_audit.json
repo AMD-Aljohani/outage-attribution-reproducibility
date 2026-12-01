@@ -1,0 +1,16 @@
+{
+ "pages_first": 812,
+ "pages_frozen": 822,
+ "pages_common": 806,
+ "first_snapshot": "2026-09-04 07:16:22+00:00",
+ "frozen_snapshot": "2026-09-24 12:28:39+00:00",
+ "incidents_first": 14630,
+ "vanished": 6,
+ "impact_edited": 6,
+ "start_edited": 8,
+ "new_after_first": 1727,
+ "new_late_over_1d": 37,
+ "poll_days": 21,
+ "span_days": 21,
+ "max_gap_days": 1
+}

@@ -1,0 +1,13 @@
+archive,variant,erasures,status,cost,actions,certificate
+original,public_record,0,impossible,,,
+original,public_record,1,impossible,,,clock_1
+original,qualified_diagnostic,0,identified,4,linked_failed_operation,
+original,qualified_diagnostic,1,identified,11,linked_failed_operation;linked_independent_path_scope,
+original,qualified_plus_unreported_source,0,impossible,,,
+original,qualified_plus_unreported_source,1,impossible,,,
+later,public_record,0,impossible,,,
+later,public_record,1,impossible,,,
+later,qualified_diagnostic,0,identified,4,linked_failed_operation,
+later,qualified_diagnostic,1,identified,11,linked_failed_operation;linked_independent_path_scope,
+later,qualified_plus_unreported_source,0,impossible,,,
+later,qualified_plus_unreported_source,1,impossible,,,

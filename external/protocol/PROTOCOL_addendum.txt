@@ -1,0 +1,9 @@
+Addendum written before any external evaluation was run (2026-11-30, after protocol hash 5dd0c641...).
+Incident-level analogues of the R9 methods for single-vendor units (no external data examined):
+- point matching: among upstream records observed by the horizon with lag (downstream onset minus record onset midpoint) in [-60,120], choose the smallest |lag|.
+- certified timing: exactly one possible record at radius 30 and that record's whole lag interval lies in the band; otherwise abstain.
+- naming: the mention-tier text names exactly one catalogue provider -> that provider; otherwise abstain.
+- combined: R9 Definition 1 with k=1 (single vendor), candidates = possible records at radius 30 observed by the horizon.
+- correctness: provider-level for naming; record-level for record decisions (record must be among the verified overlapping records).
+- maintenance notices (name contains 'maintenance' or 'scheduled', or impact 'maintenance') are excluded on both sides.
+- operational horizon for stress tests: 60 minutes.

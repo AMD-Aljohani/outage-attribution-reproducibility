@@ -1,0 +1,77 @@
+[
+ {
+  "check": "mention rule reproduces original episode labels (12 episodes)",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "attr and cause detect a causal Microsoft sentence",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "integration mention counts as mention but not cause",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "provider's own family excluded from attr/cause",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "generic upstream phrase detected without provider",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "timing roles at r=30 match grid brute force",
+  "passed": true,
+  "detail": "15 candidate pairs"
+ },
+ {
+  "check": "non-maximal proposition on 200 random instances",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "combined rule never leaves the candidates or the named provider (180 configurations)",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "study outputs are byte-identical on rerun",
+  "passed": true,
+  "detail": "9/9 files"
+ },
+ {
+  "check": "regenerated numbers_study.tex is identical",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "main.tex compiles without undefined macros, citations or references",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "supplement.tex compiles without undefined macros, citations or references",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "January: combined assigns the Microsoft record; point would switch to the route leak on omission",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "January: 14 of 24 families name Microsoft and none names Cloudflare",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "check": "route leak C18 drew no naming in any tier",
+  "passed": true,
+  "detail": ""
+ }
+]

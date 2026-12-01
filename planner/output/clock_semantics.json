@@ -1,0 +1,66 @@
+[
+  {
+    "scenario": "ledger",
+    "archived_minute": 8426,
+    "substituted_minute": 8280,
+    "peak": 4,
+    "rank": 0.9836,
+    "n_detected": 0,
+    "radius_min": 30,
+    "episodes": 11,
+    "upstream": 55,
+    "necessary": 2,
+    "midpoint": 6,
+    "sharp_lower": 2,
+    "sharp_upper": 9,
+    "universal_pairs": 1,
+    "nov20": [
+      {
+        "start_minute": 8160,
+        "end_minute": 8230,
+        "peak": 3,
+        "start_utc": "2026-11-20T16:00:00+00:00",
+        "end_utc": "2026-11-20T17:10:00+00:00"
+      },
+      {
+        "start_minute": 8310,
+        "end_minute": 8460,
+        "peak": 4,
+        "start_utc": "2026-11-20T18:30:00+00:00",
+        "end_utc": "2026-11-20T21:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "scenario": "single_impact_start",
+    "archived_minute": 8426,
+    "substituted_minute": 8280,
+    "peak": 4,
+    "rank": 0.9794,
+    "n_detected": 0,
+    "radius_min": 30,
+    "episodes": 11,
+    "upstream": 55,
+    "necessary": 2,
+    "midpoint": 6,
+    "sharp_lower": 2,
+    "sharp_upper": 9,
+    "universal_pairs": 1,
+    "nov20": [
+      {
+        "start_minute": 8160,
+        "end_minute": 8230,
+        "peak": 3,
+        "start_utc": "2026-11-20T16:00:00+00:00",
+        "end_utc": "2026-11-20T17:10:00+00:00"
+      },
+      {
+        "start_minute": 8310,
+        "end_minute": 8440,
+        "peak": 3,
+        "start_utc": "2026-11-20T18:30:00+00:00",
+        "end_utc": "2026-11-20T20:40:00+00:00"
+      }
+    ]
+  }
+]

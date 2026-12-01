@@ -1,0 +1,16 @@
+{'archive': 'original', 'variant': 'public_record', 'erasures': 0, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'original', 'variant': 'public_record', 'erasures': 1, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': 'clock_1'}
+{'archive': 'original', 'variant': 'qualified_diagnostic', 'erasures': 0, 'status': 'identified', 'cost': 4, 'actions': 'linked_failed_operation', 'certificate': ''}
+{'archive': 'original', 'variant': 'qualified_diagnostic', 'erasures': 1, 'status': 'identified', 'cost': 11, 'actions': 'linked_failed_operation;linked_independent_path_scope', 'certificate': ''}
+{'archive': 'original', 'variant': 'qualified_plus_unreported_source', 'erasures': 0, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'original', 'variant': 'qualified_plus_unreported_source', 'erasures': 1, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'later', 'variant': 'public_record', 'erasures': 0, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'later', 'variant': 'public_record', 'erasures': 1, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'later', 'variant': 'qualified_diagnostic', 'erasures': 0, 'status': 'identified', 'cost': 4, 'actions': 'linked_failed_operation', 'certificate': ''}
+{'archive': 'later', 'variant': 'qualified_diagnostic', 'erasures': 1, 'status': 'identified', 'cost': 11, 'actions': 'linked_failed_operation;linked_independent_path_scope', 'certificate': ''}
+{'archive': 'later', 'variant': 'qualified_plus_unreported_source', 'erasures': 0, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'later', 'variant': 'qualified_plus_unreported_source', 'erasures': 1, 'status': 'impossible', 'cost': None, 'actions': '', 'certificate': ''}
+{'archive': 'original', 'model': 'episode_capacity_2', 'group_min': 1, 'group_max': 2}
+{'archive': 'original', 'model': 'upstream_capacity_2', 'group_min': 1, 'group_max': 1}
+{'archive': 'later', 'model': 'episode_capacity_2', 'group_min': 1, 'group_max': 2}
+{'archive': 'later', 'model': 'upstream_capacity_2', 'group_min': 1, 'group_max': 1}

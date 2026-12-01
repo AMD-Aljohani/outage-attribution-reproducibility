@@ -1,0 +1,25 @@
+cluster,kind,t0,t1,members,first_post,mention_AWS,mention_Microsoft,mention_Google,mention_Cloudflare,mention_Salesforce,attr_AWS,attr_Microsoft,attr_Google,attr_Cloudflare,attr_Salesforce,cause_AWS,cause_Microsoft,cause_Google,cause_Cloudflare,cause_Salesforce,generic_only,uncatalogued,uncatalogued_families,silent_members,label_mention,label_mention_dom,label_attr,label_attr_dom,label_cause,label_cause_dom
+E00,D1 episode,2025-08-21 16:40:00+00:00,2025-08-21 20:00:00+00:00,30,2025-08-21 16:54:18+00:00,3,0,0,0,0,2,0,0,0,0,0,0,0,0,0,5,,0,23,AWS,AWS,abstain,abstain,abstain,abstain
+E01,D1 episode,2025-10-20 06:10:00+00:00,2025-10-20 20:40:00+00:00,201,2025-10-20 06:48:07+00:00,92,0,1,0,0,90,0,0,0,0,49,0,0,0,0,23,Meta:1;Twilio:1,2,88,AWS,AWS,AWS,AWS,AWS,AWS
+E02,D1 episode,2025-10-29 15:10:00+00:00,2025-10-29 18:10:00+00:00,43,2025-10-29 15:47:56.813000+00:00,2,13,0,0,0,2,14,0,0,0,1,5,0,0,0,2,Atlassian:1,1,26,Microsoft,Microsoft,Microsoft,Microsoft,Microsoft,Microsoft
+E03,D1 episode,2025-11-18 10:50:00+00:00,2025-11-18 15:40:00+00:00,128,2025-11-18 11:38:51.714000+00:00,0,1,0,59,0,1,1,0,56,0,1,1,0,23,0,11,Atlassian:1,1,59,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare
+E04,D1 episode,2025-12-05 08:00:00+00:00,2025-12-05 10:30:00+00:00,57,2025-12-05 08:00:00+00:00,0,0,0,22,0,0,0,0,22,0,0,0,0,14,0,11,Zendesk:1,1,24,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare
+E05,D1 episode,2026-01-05 13:20:00+00:00,2026-01-05 15:10:00+00:00,11,2026-01-05 13:35:38.931000+00:00,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,0,10,abstain,abstain,abstain,abstain,abstain,abstain
+E06,D1 episode,2026-01-22 20:10:00+00:00,2026-01-22 22:30:00+00:00,24,2026-01-22 20:15:41.550000+00:00,0,14,0,0,0,0,12,0,0,0,0,5,0,0,0,0,Okta:1;Proofpoint:1,2,12,Microsoft,Microsoft,Microsoft,Microsoft,Microsoft,Microsoft
+E07,D1 episode,2026-03-01 12:20:00+00:00,2026-03-01 15:10:00+00:00,17,2026-03-01 13:05:44.326000+00:00,9,0,0,0,0,9,0,0,0,0,2,0,0,0,0,1,,0,7,AWS,AWS,AWS,AWS,abstain,abstain
+T0318,sub-threshold trigger,2026-03-18 15:00:00+00:00,2026-03-18 17:10:00+00:00,14,2026-03-18 15:00:00.807000+00:00,0,3,0,0,0,0,1,0,0,0,0,1,0,0,0,0,,0,13,Microsoft,Microsoft,abstain,abstain,abstain,abstain
+T0326,sub-threshold trigger,2026-03-26 14:20:00+00:00,2026-03-26 16:30:00+00:00,13,2026-03-26 14:24:24.753000+00:00,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,13,abstain,abstain,abstain,abstain,abstain,abstain
+T0408,sub-threshold trigger,2026-04-08 15:40:00+00:00,2026-04-08 17:50:00+00:00,14,2026-04-08 15:54:56.631000+00:00,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1,HubSpot:1,1,12,abstain,abstain,abstain,abstain,abstain,abstain
+T0415,sub-threshold trigger,2026-04-15 13:40:00+00:00,2026-04-15 15:50:00+00:00,13,2026-04-15 13:40:28.039000+00:00,0,1,1,1,0,0,1,1,1,0,0,1,0,0,0,1,Zoom:1,1,11,abstain,abstain,abstain,abstain,abstain,abstain
+T0422,sub-threshold trigger,2026-04-22 17:40:00+00:00,2026-04-22 19:50:00+00:00,13,2026-04-22 17:43:29.471000+00:00,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,,0,11,abstain,abstain,abstain,abstain,abstain,abstain
+T0428,sub-threshold trigger,2026-04-28 13:20:00+00:00,2026-04-28 15:30:00+00:00,19,2026-04-28 13:29:57.990000+00:00,0,2,0,0,1,0,1,0,0,1,0,1,0,0,0,1,,0,16,abstain,abstain,abstain,abstain,abstain,abstain
+E08,D1 episode,2026-05-07 23:40:00+00:00,2026-05-08 03:30:00+00:00,45,2026-05-07 23:43:46.284000+00:00,12,0,0,0,0,11,0,0,0,0,2,0,0,0,0,7,Atlassian:1;HubSpot:1,2,27,AWS,AWS,AWS,AWS,abstain,abstain
+T0601,sub-threshold trigger,2026-06-01 13:10:00+00:00,2026-06-01 15:20:00+00:00,21,2026-06-01 13:30:05.560000+00:00,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,21,abstain,abstain,abstain,abstain,abstain,abstain
+T0622,sub-threshold trigger,2026-06-22 13:50:00+00:00,2026-06-22 16:00:00+00:00,27,2026-06-22 13:52:54+00:00,0,0,0,4,0,0,0,0,4,0,0,0,0,1,0,2,,0,21,Cloudflare,Cloudflare,Cloudflare,Cloudflare,abstain,abstain
+T0710,sub-threshold trigger,2026-07-10 15:50:00+00:00,2026-07-10 18:00:00+00:00,23,2026-07-10 15:57:48.855000+00:00,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,6,,0,16,abstain,abstain,abstain,abstain,abstain,abstain
+E09,D1 episode,2026-07-16 07:40:00+00:00,2026-07-16 09:40:00+00:00,22,2026-07-16 07:56:30+00:00,4,0,0,0,0,6,0,0,0,0,3,0,0,0,0,2,,0,14,AWS,AWS,AWS,AWS,AWS,AWS
+T0723,sub-threshold trigger,2026-07-23 15:00:00+00:00,2026-07-23 17:10:00+00:00,29,2026-07-23 15:00:00+00:00,0,8,0,0,0,0,7,0,0,0,0,4,0,0,0,2,,0,20,Microsoft,Microsoft,Microsoft,Microsoft,Microsoft,Microsoft
+E10,D1 episode,2026-07-24 10:30:00+00:00,2026-07-24 12:40:00+00:00,31,2026-07-24 10:36:52.252000+00:00,4,0,0,0,0,4,0,0,0,0,3,0,0,0,0,4,DigitalOcean:1,1,23,AWS,AWS,AWS,AWS,AWS,AWS
+T0901,sub-threshold trigger,2026-09-01 14:40:00+00:00,2026-09-01 16:50:00+00:00,35,2026-09-01 14:41:00+00:00,0,1,8,0,0,0,1,7,0,0,0,0,4,0,0,4,,0,23,Google,Google,Google,Google,Google,Google
+E11,D1 episode,2026-09-03 21:10:00+00:00,2026-09-03 23:20:00+00:00,28,2026-09-03 21:12:24+00:00,4,0,0,0,0,4,0,0,0,0,2,0,0,0,0,1,,0,23,AWS,AWS,AWS,AWS,abstain,abstain
+T0916,sub-threshold trigger,2026-09-16 08:40:00+00:00,2026-09-16 10:50:00+00:00,27,2026-09-16 08:47:33.263000+00:00,0,1,0,0,7,0,1,0,0,7,0,0,0,0,4,5,,0,14,Salesforce,Salesforce,Salesforce,Salesforce,Salesforce,Salesforce
